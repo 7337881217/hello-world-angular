@@ -1,0 +1,7 @@
+{
+  "name": "hello-world-angular",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve"
+  }
+}
